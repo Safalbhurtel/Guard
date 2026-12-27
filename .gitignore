@@ -1,0 +1,22 @@
+# Built outputs & Gradle caches
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Local IDE & environment config
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+local.properties
+
+# Release signing credentials (keep private)
+keystore.properties
+*.jks
+*.keystore

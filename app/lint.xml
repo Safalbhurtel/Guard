@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lint>
+    <!-- Toolchain versions are pinned intentionally to Gradle 8.11.1 / JDK 17 compatibility -->
+    <issue id="AndroidGradlePluginVersion" severity="ignore" />
+    <issue id="GradleDependency" severity="ignore" />
+    <!-- targetSdk 35 (Android 15) is chosen for maximum OEM package installer compatibility -->
+    <issue id="OldTargetApi" severity="ignore" />
+    <!-- mipmap-anydpi-v26 is required by AAPT2 for adaptive-icon XML packaging -->
+    <issue id="ObsoleteSdkInt">
+        <ignore path="res/mipmap-anydpi-v26" />
+    </issue>
+</lint>

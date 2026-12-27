@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SafalGuard</string>
+    <string name="accessibility_service_label">SafalGuard Anti-Theft Shield</string>
+    <string name="accessibility_service_description">Detects Power Menu and Quick Settings panels only while your phone is locked, displaying a shield until you verify your existing device screen lock.</string>
+    <string name="device_admin_label">SafalGuard Anti-Uninstall &amp; Intruder Watch</string>
+    <string name="device_admin_description">Prevents unauthorized uninstallation and counts consecutive failed unlock attempts for intruder capture.</string>
+    <string name="device_admin_disable_warning">SafalGuard anti-theft protection is active. Disabling Device Admin allows the app to be uninstalled.</string>
+    <string name="device_admin_explanation">Activate Device Admin to prevent easy uninstallation and detect failed unlock attempts.</string>
+    <string name="overlay_badge">SAFALGUARD PROTECTED</string>
+    <string name="overlay_title_power_menu">Power Menu Locked</string>
+    <string name="overlay_title_quick_settings">Quick Settings Locked</string>
+    <string name="overlay_title_default">Device Protected</string>
+    <string name="overlay_subtitle_power_menu">Verify your phone\'s screen lock before shutting down or restarting.</string>
+    <string name="overlay_subtitle_quick_settings">Verify your phone\'s screen lock before changing Wi-Fi, Hotspot, Mobile Data, Airplane Mode, Location, or Bluetooth.</string>
+    <string name="overlay_subtitle_default">Verify your phone\'s screen lock to continue.</string>
+    <string name="overlay_action_verify">Verify Device Lock</string>
+    <string name="overlay_action_dismiss">Return to Lock Screen</string>
+    <string name="overlay_reason_power_menu">power menu</string>
+    <string name="overlay_reason_quick_settings">quick settings</string>
+    <string name="task_channel_name">SafalGuard Security Task</string>
+    <string name="task_notif_location">Fetching offline GPS location</string>
+    <string name="task_notif_siren">Emergency anti-theft siren active</string>
+    <string name="task_notif_camera">Securing intruder evidence</string>
+    <string name="shield_channel_name">SafalGuard Protection Status</string>
+    <string name="shield_notif_title">SafalGuard Active</string>
+    <string name="shield_notif_text">Lock-screen anti-theft shield is monitoring.</string>
+</resources>
